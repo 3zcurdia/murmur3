@@ -11,4 +11,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 rustler = "0.37"
-murmur3 = "0.5.1"
+murmur3 = "0.6.1"
